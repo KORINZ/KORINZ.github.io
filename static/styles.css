@@ -1535,6 +1535,64 @@ figure img:hover {
     }
 }
 
+.dissertation {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin: 1rem 0 2rem;
+}
+
+.dissertation-cover {
+    flex: 0 0 auto;
+}
+
+.dissertation-cover img {
+    display: block;
+    height: auto;
+    transition: transform 0.3s ease-in-out;
+}
+
+.dissertation-cover img:hover {
+    transform: scale(1.05);
+}
+
+.dissertation-info {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.dissertation-label {
+    margin: 0 0 0.25rem;
+    font-size: 0.85em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.dissertation-title {
+    margin: 0 0 0.75rem;
+    font-size: 1.15em;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.dissertation-subtitle {
+    margin: -0.5rem 0 0.75rem;
+    opacity: 0.85;
+}
+
+.dissertation-info p {
+    margin: 0.25rem 0;
+}
+
+@media (max-width: 600px) {
+    .dissertation {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}
+
 body.dark figure img {
     filter: brightness(0.7) contrast(0.85) !important;
 }
