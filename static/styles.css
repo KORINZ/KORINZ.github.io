@@ -1371,6 +1371,15 @@ body.dark #newsBox {
     border: 2px solid black;
 }
 
+/* Align the visible left edge with headings; the 2px border is white (invisible) in light mode */
+.cv-button {
+    margin-left: -2px;
+}
+
+body.dark .cv-button {
+    margin-left: 0;
+}
+
 .custom-button:active {
     transform: scale(0.90);
 }
